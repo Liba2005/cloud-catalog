@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Enterprise Cloud Service Catalog</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #eef2f7;
+            margin: 0;
+            padding: 0;
+            color: #222;
+        }
+
+        header {
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 35px 15px;
+        }
+
+        header h1 {
+            margin-bottom: 12px;
+        }
+
+        header p {
+            font-size: 17px;
+        }
+
+        main {
+            width: 85%;
+            max-width: 750px;
+            margin: 45px auto;
+            background: white;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px #0002;
+            text-align: center;
+        }
+
+        .student {
+            background: #e0e7ff;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            color: #172554;
+            font-weight: bold;
+        }
+
+        button {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            margin: 15px 0;
+            border: none;
+            border-radius: 7px;
+            background: #2563eb;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1e40af;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #555;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Enterprise Cloud Service Catalog</h1>
+        <p>Explore our Cloud Services and System Status</p>
+    </header>
+
+    <main>
+
+        <h2>Welcome to Cloud Catalog</h2>
+
+        <div class="student">
+            Name: LIBA ELIZABATH <br><br>
+            Roll Number: 2648038
+        </div>
+
+        <p>
+            Select an option below to explore the cloud
+            service catalog or check the system health.
+        </p>
+
+        <button onclick="location.href='/api/services'">
+            View Cloud Services
+        </button>
+
+        <button onclick="location.href='/api/status'">
+            Check System Status
+        </button>
+
+    </main>
+
+    <footer>
+        <p>Enterprise Cloud Service Catalog | Node.js & Express</p>
+    </footer>
+
+</body>
+</html>
